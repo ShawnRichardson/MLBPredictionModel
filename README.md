@@ -6,7 +6,7 @@ This project runs through the terminal but is coded to pull up a graphical user 
 To run:
 1. This is not needed, the program can run without it, but signing up for a free sports      betting market API key is recommended at https://the-odds-api.com
 
-2. (In the terminal) export ODDS_API_KEY="<your API key>"
+2. (In the terminal) export ODDS_API_KEY="your API key"
 3. (In the terminal) python gui.py
 
 4. Once the GUI is pulled up navigate to the Train / Backtest tab and run it.
